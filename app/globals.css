@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #f9f6f0;
+  --color-espresso: #2d241e;
+  --color-bronze: #8c6239;
+  --color-latte: #d4c5b9;
+}
+
+@layer base {
+  body {
+    @apply bg-alabaster text-espresso;
+  }
+}
